@@ -1,34 +1,33 @@
 # Installation Guide - Win OS
 
 ### Download/Install needed header, libraries & files
-**We require a boost version. Im workng always with 1.54.0+
-* download boost:
+- We require a boost version. Im workng always with 1.54.0+
+  * download boost
 
-`http://downloads.sourceforge.net/project/boost/boost/1.54.0/boost_1_54_0.zip`
+    `http://downloads.sourceforge.net/project/boost/boost/1.54.0/boost_1_54_0.zip`
 
-* We also require viusal studio. I suggest VS 2010 Express since it is for free and easy to use, you can download it here:
-`http://www.visualstudio.com/de-de/downloads/download-visual-studio-vs#DownloadFamilies_4`
+  * We also require viusal studio. I suggest VS 2010 Express since it is for free and easy to use, you can download it here:
+    `http://www.visualstudio.com/de-de/downloads/download-visual-studio-vs#DownloadFamilies_4`
 
-* Now we need only the system, you can download it here:
-`https://github.com/OHSystem/ohsystem/archive/master.zip`
+  * Now we need only the system, you can download it here:
 
-** unzip files:
-* on its best move boost to a short direction like 'C:\' and unzip it there
-* now unzip the system and open at ohsystem/ghost++/ghost.sln, it will be open in visual studio
+    `https://github.com/OHSystem/ohsystem/archive/master.zip`
 
-** install boost
-* After you have opened the project we need to install boost libs:
-1. STRG+R -> cmd -> Enter
-2. cd C:\boost_1_54_0\
-3. .\bjam
-4. .\b2
+- unzip files:
+  * on its best move boost to a short direction like 'C:\' and unzip it there
+  * now unzip the system and open at ohsystem/ghost++/ghost.sln, it will be open in visual studio
 
-* Next we need to include the libs on the project. Go to Visual Studio 2010 and right click the solution ghost, and open the properties
-1. Select 'VC++ Directions' 
-2. Add in Included Direction:
-`C;\boost_1_54_0;$(IncludePath)`
-3. Add also on 'Library Directions'
-`C;\boost_1_54_0\stage\lib;`
+- install boost
+  * After you have opened the project we need to install boost libs:
+    1. STRG+R -> cmd -> Enter
+    2. `cd C:\boost_1_54_0\`
+    3. `.\bjam`
+    4. `.\b2`
+
+  * Next we need to include the libs on the project. Go to Visual Studio 2010 and right click the solution ghost, and open the properties
+    1. Select 'VC++ Directions' 
+    2. Add in Included Direction: `C;\boost_1_54_0;$(IncludePath)`
+    3. Add also on 'Library Directions': `C;\boost_1_54_0\stage\lib;`
 
 * Now you can compile the whole solution. For this choose Release MySQL as property.
 
