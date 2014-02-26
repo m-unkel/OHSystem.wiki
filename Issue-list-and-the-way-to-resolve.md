@@ -21,7 +21,7 @@ If you have found a new issue or error which is not listed here, please take you
       - Remove all statsupdates except one (prefereable statsupdate should be done ona channelbot)
       - Update stats
 
-### Garena broadcast 'is trying to join, but he has invalid username (digits only)'
+### Garena broadcast: 'is trying to join, but he has invalid username (digits only)'
   - We have restricted usernames with numbers only. We dont like this.
   - Search in your game_base.cpp the line: '// check if player has only digits'
   - Remove this and the following function.
