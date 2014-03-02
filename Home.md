@@ -15,73 +15,21 @@ the Free Software Foundation, either version 3 of the License, or
 
 ---
 
-### Visual Features:
-- ####Live games
-  - Show current games via Ajax and join them directly:
-    ![ScreenShot](http://ohsystem.net/public_images/gamelist.PNG)
+## Guides
+### Installation:
+- [Win OS](https://github.com/OHSystem/ohsystem/wiki/Installation-WinOS)
+- [UNIX](https://github.com/OHSystem/ohsystem/wiki/Installation---UNIX)
 
-  - View current running games live and keep track of them with the help of a fancy ajax refresh:
-    ![ScreenShot](http://ohsystem.net/public_images/live_games.PNG)
+### Other:
+- [How to set a user level](https://github.com/OHSystem/ohsystem/wiki/How-to-change-users-level)
 
-  - Manage settings via remote control
+## Descriptions
+- [Command List](https://github.com/OHSystem/ohsystem/wiki/Commands)
+- [Anti Farm Script](https://github.com/OHSystem/ohsystem/wiki/Anti-Farm-Patch)
 
-    ![ScreenShot](http://ohsystem.net/public_images/remote%20control.PNG)
-    
-  - Or simple chat with friends or players on in the current game:
-    ![ScreenShot](http://ohsystem.net/public_images/chat.PNG)
-
----
-
-- ####Statistical recording:
-  - Optimized update statistics which does not overload the server:
-    ![ScreenShot](http://ohsystem.net/public_images/update.PNG)
-
-  - Be able to compare yourself with other people:
-    ![ScreenShot](http://ohsystem.net/public_images/top.PNG)
-    Everything is sortable, including countries!
-
-  - Detailed statistics of each players for the current month (and previous):
-    ![ScreenShot](http://ohsystem.net/public_images/profile.PNG)
-
----
-
-- ####Easy manage and control able:
-  - Simple control of ban list, with lots of options and fitters:
-    ![ScreenShot](http://ohsystem.net/public_images/banadd.PNG)
-    ![ScreenShot](http://ohsystem.net/public_images/banoptions.PNG)
-  
-  - Easy setup role::
-    ![ScreenShot](http://ohsystem.net/public_images/roles.PNG)
-
-  - Manage different types of games, where they will each generate separated statistics:
-    ![ScreenShot](http://ohsystem.net/public_images/alias.PNG)
-
-  - We support multiply layers and templates to offer a complete hosting system:
-    ![ScreenShot](http://ohsystem.net/public_images/singlegame.PNG)
-    ![ScreenShot](http://ohsystem.net/public_images/tree.PNG)
-
-  - Review the entire game log, including lobby:
-    ![ScreenShot](http://ohsystem.net/public_images/logs.PNG)
-
-  - For users who are not administrators, and who have the ban option there is a special Moderator panel
-    ![ScreenShot](http://ohsystem.net/public_images/mods.PNG)
-  
-  - Easily check for abusive usage by review the admin log:
-    ![ScreenShot](http://ohsystem.net/public_images/adminlog.PNG)
-    
----
-
-### Backend Features:
-  - Full integration of temporary bans
-  - Full integration of autobans, individual for leaving and disconnecting
-  - Full integration for IPRange bans, Country Bans and Hostname bans
-  - Full integration for broadcasting games to other platforms, WC3Connect or Garena
-  - Detailed parsing for dota statistics
-  - Full fixed balance system
-  - Multiple options to handle join events and restriction
-  - Integration of virtual lobbies to inform users before kicking them
-  - Message system, contact people from all over the Realms
-  - and a lot more featurs.
+## Issues, known problems & ways to resolve
+- [List](https://github.com/OHSystem/ohsystem/wiki/Issue-list-and-the-way-to-resolve)
+- [Forum](http://ohsystem.net/forum/viewforum.php?f=3)
 
 ----
 
