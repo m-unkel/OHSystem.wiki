@@ -8,7 +8,9 @@ The player who will be promoted require certain things:
 
 The root admin/owner can now easily promote him:
 
-1. There is a command called !setp <player> <rank> [realm] Realm is optional it will always use then the current realm
+1. There is a command called 
+   ````!setp player rank [realm]````
+   Realm is optional it will always use then the current realm
 
 2. The other way is va admin panel
 
