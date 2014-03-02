@@ -1,7 +1,7 @@
 Our system is highly protected from any abuse, this is why its not that easy to promote a player.
 
 The player who will be promoted require certain things:
-- Need to be registered on the statsPage
+- Need to be registered on the stats page
 - Need to have a confirmed account
 
 ---
