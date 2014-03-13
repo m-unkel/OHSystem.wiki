@@ -19,7 +19,7 @@
 
 - install boost
   * After you have opened the project we need to install boost libs:
-    1. STRG+R -> cmd -> Enter
+    1. CTRL+R -> cmd -> Enter
     2. `cd C:\boost_1_54_0\`
     3. `.\bjam`
     4. `.\b2`
