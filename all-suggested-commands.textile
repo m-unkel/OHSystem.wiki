@@ -94,7 +94,7 @@
 !pm    userto message
 !points  || !pts    
 !bet    value(1-50)
-## !top  || !top10   
+!top  || !top10   
 !pause    
 !unpause    
 !wp  !cb  !winperc  !checkbalance    
