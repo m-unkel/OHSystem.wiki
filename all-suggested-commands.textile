@@ -1,0 +1,121 @@
+!ac    Admin Chat
+!forcemode
+!setlevel    user level
+!insult || !i    fun command
+!setinsult    fun command
+!simulatechat || sc    suser message
+!setp  ||  !sep  ||  !setpermission    name newlevel [player] [rank] [realm]    promote registered+confirmed players
+!only  || !unallow || !disallow  ||  !deniecountry    countries
+!forcegproxy    
+!nogarena    kick garena users from game
+!deny    deni player from lobby
+!checkpp  || !pp    name    check ping a player
+!ppadd  ||  !punish    victim amount reason (add penalty point)
+!give    user things
+========================= Admin Commands ============================
+!abort  || !a   stop starting countdown  
+!autobalance  || !ab  || !abc    AUTO BALANCE
+!addban  || !ban  || !b    victim reason
+!owner    set game owner
+!tempban  || !tban  || !tb    victim reason
+!announce  || !ann    time message
+!autosave  on/off
+!autostart  on/off  number_players
+!banlast  || !bl    reason
+!tbanlast  || !tbl    reason
+!check    name
+!checkban    name
+!clearhcl    
+!close    number number  close slots 1
+!closeall  || !ca    close all open slots
+!comp    slot(1-10) skill(1-3)
+!compcolour    slot(1-10) color (1-10)
+!comphandicap    slot(1-10) handicap(50-100)
+!comprace    slot(1-10) race(human-orc-night elf-undead-random)
+!compteam    slot(1-10) team(1-2)
+!dbstatus    
+!download  || !dl    name
+!drop    drop lagged out
+!end
+!fakeplayer    name
+!from    show players countries
+!hcl  || !mode    game mod(ap-sd-ar-rd-cm-lm)
+!hold    name name name ...
+!holdslot  || !hs    name slot(1-10)
+!kick || !k    name
+!latency    value(21-500)
+!gamelock    
+!messages    on/off local admin message
+!ohbalance    on/off auto balance
+!mute  || !m    name
+!muteall    
+!open  || !op    slot slot slot ... (1-10)
+!openall  || !opa    
+!ping || !p    value kick players with ping higher than ...  or show all players ping (empty)
+!priv    hostname  rehost as private
+!pub    hostname  rehost as public
+!refresh    on/off refresh messages
+!say    
+!sendlan    ip port
+!sp    shuffling players
+!start  || !s    force
+!swap  || !sw    slot slot
+!synclimit    value(10-10000)
+!unhost    
+!gameunlock    
+!unmute  || !um    name
+!unmuteall  || !uma    
+!virtualhost    
+!votecancel    
+!w    name message
+!winner    Set game winner by admin (Scourge-Sentinel)
+!checkme  || !cm
+!stats    name
+!rank  !rd  !rl  !ri    name
+!statsaliases  !sl  !sd  !si  
+!sd    [!sd lex 05 2014] [!sd lex 5 2014] [!sd lex]  all stats: [!sd lex 0 0]
+!streak  !std  !stl  !sti    
+!version    
+!wvk  || !whovk  || !whovoted  || !whovotekicked    
+!votekick    name reason
+!vkreasons  ||  !vkreason  ||  !votekickr  ||  !votekickreasons   !vkr    
+!votestart || !ready || !vs    
+!yes  !y    
+!draw  !rmk  !remake    
+!undraw  ||  !unrmk    
+!ff  ||  !gg  ||  !forfeit    
+================================= Other New Commands ===============================
+!id    
+!whoff  || !wff    
+!ob  || !obs  ||  !observe  || !observer    
+!unob  || !unobs  || !unobserve  || !unobserver    
+!pw  || !pass  || !password    
+!lg  || !lastgame    
+!pm    userto message
+!points  || !pts    
+!bet    value(1-50)
+## !top  || !top10   
+!pause    
+!unpause    
+!wp  !cb  !winperc  !checkbalance    
+!slap    
+!ignore  || !ig    name
+!unignore  || !ui    name
+!ignoreall  || !ia    
+!unignoreall  || !uia    
+!r  || !rule  || !rules    
+!votemute    name
+!a    autoending break in the game
+!vote  || !v    vote for game mode
+!voteoptions  || !votelist  || !vo  || !voteoption    
+!voteresult  || !vr    show result vote mode
+!nolag    name
+!reg  || !registration    mail password
+!verify  || !confirm    email password
+!exp  || !lvl  || !level    name
+!votebalance  
+!reputation  || !rep
+!use
+!swaprequest || !swr    name
+!swapaccept  || !swa    name
+!swapabort  || !swc
