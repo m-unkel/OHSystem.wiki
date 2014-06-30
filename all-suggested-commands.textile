@@ -1,241 +1,138 @@
-!ac    Admin Chat
-
-!forcemode
-
-!setlevel    user level
-
-!insult || !i    fun command
-
-!setinsult    fun command
-
-!simulatechat || sc    suser message
-
-!setp  ||  !sep  ||  !setpermission    name newlevel [player] [rank] [realm]    promote registered+confirmed players
-
-!only  || !unallow || !disallow  ||  !deniecountry    countries
-
-!forcegproxy    
-
-!nogarena    kick garena users from game
-
-!deny    deni player from lobby
-
-!checkpp  || !pp    name    check ping a player
-
-!ppadd  ||  !punish    victim amount reason (add penalty point)
-
-!give    user things
-
-========================= Admin Commands ============================
-
-!abort  || !a   stop starting countdown  
-
-!autobalance  || !ab  || !abc    AUTO BALANCE
-
-!addban  || !ban  || !b    victim reason
-
-!owner    set game owner
-
-!tempban  || !tban  || !tb    victim reason
-
-!announce  || !ann    time message
-
-!autosave  on/off
-
-!autostart  on/off  number_players
-
-!banlast  || !bl    reason
-
-!tbanlast  || !tbl    reason
-
-!check    name
-
-!checkban    name
-
-!clearhcl    
-
-!close    number number  close slots (1-12)
-
-!closeall  || !ca    close all open slots
-
-!comp    slot(1-10) skill(1-3)
-
-!compcolour    slot(1-10) color (1-10)
-
-!comphandicap    slot(1-10) handicap(50-100)
-
-!comprace    slot(1-10) race(human-orc-night elf-undead-random)
-
-!compteam    slot(1-10) team(1-2)
-
-!dbstatus    
-
-!download  || !dl    name
-
-!drop    drop lagged out
-
-!end
-
-!fakeplayer    name
-
-!from    show players countries
-
-!hcl  || !mode    game mod(ap-sd-ar-rd-cm-lm)
-
-!hold    name name name ...
-
-!holdslot  || !hs    name slot(1-10)
-
-!kick || !k    name
-
-!latency    value(21-500)
-
-!gamelock    
-
-!messages    on/off local admin message
-
-!ohbalance    on/off auto balance
-
-!mute  || !m    name
-
-!muteall    
-
-!open  || !op    slot slot slot ... (1-10)
-
-!openall  || !opa    
-
-!ping || !p    value kick players with ping higher than ...  or show all players ping (empty)
-
-!priv    hostname  rehost as private
-
-!pub    hostname  rehost as public
-
-!refresh    on/off refresh messages
-
-!say    
-
-!sendlan    ip port
-
-!sp    shuffling players
-
-!start  || !s    force
-
-!swap  || !sw    slot slot
-
-!synclimit    value(10-10000)
-
-!unhost    
-
-!gameunlock    
-
-!unmute  || !um    name
-
-!unmuteall  || !uma    
-
-!virtualhost    
-
-!votecancel    
-
-!w    name message
-
-!winner    Set game winner by admin (Scourge-Sentinel)
-
-!checkme  || !cm
-
-!stats    name
-
-!rank  !rd  !rl  !ri    name
-
-!statsaliases  !sl  !sd  !si  
-
-!sd    [!sd lex 05 2014] [!sd lex 5 2014] [!sd lex]  all stats: [!sd lex 0 0]
-
-!streak  !std  !stl  !sti    
-
-!version    
-
-!wvk  || !whovk  || !whovoted  || !whovotekicked    
-
-!votekick    name reason
-
-!vkreasons  ||  !vkreason  ||  !votekickr  ||  !votekickreasons   !vkr   
- 
-!votestart || !ready || !vs    
-
-!yes  !y    
-
-!draw  !rmk  !remake    
-
-!undraw  ||  !unrmk    
-
-!ff  ||  !gg  ||  !forfeit  
-  
-================================= Other New Commands ===============================
-
-!id    
-
-!whoff  || !wff    
-
-!ob  || !obs  ||  !observe  || !observer  
-  
-!unob  || !unobs  || !unobserve  || !unobserver  
-  
-!pw  || !pass  || !password    
-
-!lg  || !lastgame    
-
-!pm    userto message
-
-!points  || !pts    
-
-!bet    value(1-50)
-
-!top  || !top10   
-
-!pause    
-
-!unpause    
-
-!wp  !cb  !winperc  !checkbalance    
-
-!slap    
-
-!ignore  || !ig    name
-
-!unignore  || !ui    name
-
-!ignoreall  || !ia    
-
-!unignoreall  || !uia    
-
-!r  || !rule  || !rules  
-  
-!votemute    name
-
-!a    autoending break in the game
-
-!vote  || !v    vote for game mode
-
-!voteoptions  || !votelist  || !vo  || !voteoption 
-   
-!voteresult  || !vr    show result vote mode
-
-!nolag    name
-
-!reg  || !registration    mail password
-
-!verify  || !confirm    email password
-
-!exp  || !lvl  || !level    name
-
-!votebalance  
-
-!reputation  || !rep
-
-!use
-
-!swaprequest || !swr    name
-
-!swapaccept  || !swa    name
-
-!swapabort  || !swc
+<style>table,th,td{border:2px solid #86BCFF;}td,th{padding:10px;vertical-align:text-top;}tr.alt{background-color:#ECF4FF;}tr{background-color:#DBEBFF;}th{background-color:#A8CFFF;}h1{font-size:140%;font-weight:bold;margin-bottom:50px;}</style>
+  <h1>Bot Commands</h1>
+  <table style="width: 90%; margin-left: 5%;">
+    <thead>
+      <tr>
+        <th style="width:15%">User Group</th><th style="width:10%">Command Typo</th><th style="width:20%">Command</th><th style="width:55%">Note</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td rowspan="46">Level:0<br /><b>Public Access</b></td><td rowspan="10">Channel/In Game Commands</td><td>!stats</td><td>Displays overall stats</td></tr>
+      <tr><td>!statsaliases</td><td>Displays all possible stats suffix</td></tr>
+      <tr><td>!stats<i>suffix</i> <i>name</i></td><td>suffix: reference to previus command</td></tr>
+      <tr><td>!rank<i>suffix</i> <i>name</i></td><td>suffix: reference to previus command</td></tr>
+      <tr><td>!streak<i>suffix</i> <i>name</i></td><td>suffix: reference to previus command</td></tr>
+      <tr><td>!pm <i>targetplayer</i> <i>message</i></td><td>sending a message to a player, used to be announced on channel or game join</td></tr>
+      <tr><td>!inbox</td><td>displays a message if a player recieved one</td></tr>
+      <tr><td>!register <i>email</i> <i>password</i></td><td>register a player remotly on the statspage, the command is hidden on lobby & game, in channel it required to be whispered</td></tr>
+      <tr><td>!points <i>targetplayer</i></td><td>displays playerpoints</td></tr>
+      <tr><td>!version</td><td>returns the current version of the bot</td></tr>
+      <tr><td rowspan="4">Channel Commands</td><td>!games</td><td>displays all current hosted games</td></tr>
+      <tr><td>!confirm <i>email</i> <i>protectpassword</i></td><td>confirm an account on the statspage and validate it, only possible by whisper</td></tr>
+      <tr><td>!checkban</td><td>displays if a player is banned under name</td></tr>
+      <tr><td>!checkipban</td><td>displays if a player is banned under ip</td></tr>
+      <tr><td rowspan="32">In Game Commands</td><td>!vkreasons</td><td>returns the allowed reasons to votekick a player</td></tr>
+      <tr><td>!votekick <i>targetplayer</i> <i>reason</i></td><td>starting a votekick for a player. You cannot votekick yourself nor someone from the opposite team</td></tr>
+      <tr><td>!yes</td><td>agree to a votekick</td></tr>
+      <tr><td>!whovotekicked</td><td>displays who voted to votekick a player</td></tr>
+      <tr><td>!votestart</td><td>allow early start if enabled, its announced when you join the lobby</td></tr>
+      <tr><td>!draw</td><td>vote for a draw in a game</td></tr>
+      <tr><td>!undraw</td><td>reject your vote for a draw</td></tr>
+      <tr><td>!forfeit</td><td>command to forfeit a game, basically possible after 20 min, every leaver on your team reduce the time by 3 min</td></tr>
+      <tr><td>!whoff</td><td>displays who forfeited already and their teams</td></tr>
+      <tr><td>!id</td><td>returns your unique id, you can use it as example like: http://stats.slashgaming.net/?u=YOURID</td></tr>
+      <tr><td>!pass <i>protectpassword</i></td><td>verify the account as your account if a password protection is set and the password was correct. Else without or wrong password you will be kicked within 20 seconds, the password is cached for 3 hours</td></tr>
+      <tr><td>!bet <i>amount</i></td><td>to bet points ingame</td></tr>
+      <tr><td>!cb</td><td>displays the balance rotatio of the teams</td></tr>
+      <tr><td>!slap <i>targetplayer</i></td><td>fun command</td></tr>
+      <tr><td>!ignore <i>targetplayer</i></td><td>ignores a single player</td></tr>
+      <tr><td>!unignore <i>targetplayer</i></td><td>unignores a single player</td></tr>
+      <tr><td>!ignoreall</td><td>ignore all players</td></tr>
+      <tr><td>!unignoreall</td><td>unignore all players</td></tr>
+      <tr><td>!rules</td><td>displays the tags of the current rules</td></tr>
+      <tr><td>!rules <i>tag</i></td><td>display the specific rule which is relating to the tag</td></tr>
+      <tr><td>!votemute <i>targetplayer</i></td><td>allows to votemute a player, if the targetplayer is in the opposite team it will only mute his allchat, on your team it will mute his full chat</td></tr>
+      <tr><td>!a</td><td>abortion for the minor team when the autoend has triggered</td></tr>
+      <tr><td>!ping </td><td>returns your current ping</td></tr>
+      <tr><td>!voteoptions</td><td>if enabled displays all the modes you can vote for</td></tr>
+      <tr><td>!vote <i>optionnumber</i></td><td>votes for a specific mode, cant be changed, if voting is enabled its announced on if you join</td></tr>
+      <tr><td>!voteresult</td><td>displays the current voteresult</td></tr>
+      <tr><td>!nolag</td><td>enables no lag, no laggscreens is displayed when you are lagging</td></tr>
+      <tr><td>!exp <i>targetplayer</i></td><td>displays current exp & level</td></tr>
+      <tr><td>!votebalance</td><td>voteing for a single balance</td></tr>
+      <tr><td>!reputation <i>targetplayer</i></td><td>displays users reputation, leading on the player rate</td></tr>
+      <tr><td>!use</td><td>uses a thing when an admn gave you one</td></tr>
+      <tr><td>!chedkme</td><td>returns information about your current status</td></tr>
+      <tr><td rowspan="2">Level3:<br /><span style="color:orange"><b>Premium Access</b></span></td><td rowspan="2">In Game Command</td><td>!ob</td><td>If observing is allowed it swaps the premium member to an observer slot and increase autostart limit</td></tr>
+      <tr><td>!unob</td><td>Revert the process from above, may kick the latest joined player if the game is full</td></tr>
+      <tr><td rowspan="23">Level6:<br /><b><span style="color:#00cdcd">Game Moderator</span><br /><span style="color:violet">Forum Moderator</span></b></span></td><td rowspan="5">Channel / In Game Command</td>
+      <td>!checkpp <i>targetplayer</i></td><td>checks the penality points of a player</td></tr>
+      <tr><td>!ppadd <i>targetplayer</i> <i>amount</i> <i>reason</i></td><td>Adding penality points to a player, at a maximum there 3 possible</td></tr>
+      <tr><td>!tban <i>targetplayer</i> <i>amount</i> <i>suffix</i> <i>reason</i></td><td>Adding a temporary ban, suffix can be hour or day, at a maximum 5 days are possible</td></tr>
+      <tr><td>!forcegproxy <i>targetplayer</i></td><td>Forcing a player to use gproxy</td></tr>
+      <tr><td>!ppadd <i>targetplayer</i> <i>amount</i> <i>reason</i></td><td>Adding penality points to a player, at a maximum there 3 possible</td></tr>
+      <tr><td rowspan="3">Channel Commands</td><td>!vouch <i>targetplayer</i></td><td>vouching a player to level 1</td></tr>
+      <tr><td>!checkban <i>targetplayer</i></td><td>Checks if a player is banned by name</td></tr>
+      <tr><td>!checkipban <i>targetplayer</i></td><td>Checks if a player is banned by ip</td></tr>
+      <tr><td rowspan="15">In Game Commands</td><td>!ac <i>message</i></td><td>writing a message to the admin chat</td></tr>
+      <tr><td>!nogarena <i>on/off</i></td><td>can disable garena players</td></tr>
+      <tr><td>!deny <i>targetplayer</i></td><td>can disable a player for this lobby</td></tr>
+      <tr><td>!tbl </td><td>bans the last leaver for 5 days automatically with reason leaver, </td></tr>
+      <tr><td>!check <i>targetplayer</i></td><td>checking informaton about a player</td></tr>
+      <tr><td>!drop</td><td>reject a player from a game on the lagg screen</td></tr>
+      <tr><td>!mute <i>targetplayer</i></td><td>mute a player completely on the chat</td></tr>
+      <tr><td>!unmute <i>targetplayer</i></td><td>unmute a player completely on the chat</td></tr>
+      <tr><td>!muteall</i></td><td>mute allchat</td></tr>
+      <tr><td>!muteall <i>targetplayer</i></td><td>mute a player on the allchat</td></tr>
+      <tr><td>!unmuteall</td><td>unmute allchat</td></tr>
+      <tr><td>!unmuteall <i>targetplayer</i></td><td>unmute a player on the allchat</td></tr>
+      <tr><td>!ping</td><td>displays ping of each player</td></tr>
+      <tr><td>!from</td><td>displays country of each player</td></tr>
+      <tr><td>!votecancel</td><td>cancel a votekick</td></tr>
+      <tr><td rowspan="6">Level 7:<br /><span style="color:#00af5a;"><b>Administrators</b></span></td><td rowspan="4">Channel / In Game Command</td>
+          <td>!ban <i>targetplayer</i> <i>reason</i></td><td>bans a player permanent</td></tr>
+      <tr><td>!ppadd <i>targetplayer</i> <i>amount</i> <i>reason</i></td><td>Adding penality points to a player, at a maximum there 8 possible</td></tr>
+      <tr><td>!tban <i>targetplayer</i> <i>amount</i> <i>suffix</i> <i>reason</i></td><td>Adding a temporary ban, suffix can be hour, day, week or month, no maximum</td></tr>
+      <tr><td>!unban <i>targetplayer</i></td><td>Unbanning a player</td></tr>
+      <tr><td rowspan="2">In Game Commands</td><td>!a</td><td>Aborting the start cooldown</td></tr>
+      <tr><td>!banlast</td><td>Bans the last leaver permanently automatically with reason leaver</td></tr>
+      <tr><td rowspan="14">Level 8:<br /><b><span style="color: blue;">Lead Administrator<br />Server Moderator</b></span></td><td rowspan="14">In Game Commands</td>
+           <td>!autostart <i>playernumber</i></td><td>Changes the player autostart number</td></tr>
+      <tr><td>!clearhcl</td><td>clears the HCL</td></tr>
+      <tr><td>!comp <i>slot</i> <i>level</i></td><td>Adding a computer slot</td></tr>
+      <tr><td>!download <i>targetplayer</i></td><td>Allows download for a specific player</td></tr>
+      <tr><td>!end</td><td>Can end the game imidiatly</td></tr>
+      <tr><td>!hcl <i>hcl</i></td><td>setting a new HCL</td></tr>
+      <tr><td>!hold <i>targetplayer</i></td><td>holding for a player a slot. Its diffrent from the normal ghost, a fake player join and reserving the slot, marked in yellow and named '!RES!', DO NOT KICK HIM!</td></tr>
+      <tr><td>!open <i>slot</i></td><td>open a slot</td></tr>
+      <tr><td>!close <i>slot</i></td><td>close a slot</td></tr>
+      <tr><td>!owner </td><td>setting game owner to the user, doesnt have a affect</td></tr>
+      <tr><td>!start <i>force</i></td><td>start the game, with force imidiatly without a check</td></tr>
+      <tr><td>!swap <i>slot1</i> <i>slot2</i></td><td>swapping two slots, NEVER swap a fakeplayer if someone is observing the game</td></tr>
+      <tr><td>!unhost</td><td>to unhost a lobby</td></tr>
+      <tr><td>!open <i>slot</i></td><td>open a slot</td></tr>
+      <tr><td rowspan="30">Level 9:<br /><span style="color: red;"><b>Head Administrator</b></span></td><td rowspan="10">Channel Commands</td>
+          <td>!statsreset <i>targetplayer</i></td><td>reseting stats for a player</td></tr>
+      <tr><td>!alias <i>targetplayer</i></td><td>displays last 4 aliases of a player</td></tr>
+      <tr><td>!rpp <i>targetplayer</i> <i>amount</i> <i>reason</i></td><td>removing the last amount of penality points with the reason</td></tr>
+      <tr><td>!dbstatus</td><td>displays open & idle mysql connections</td></tr>
+      <tr><td>!getgames</td><td>display bot information about running games</td></tr>
+      <tr><td>!getgame <i>gamenumber</i></td><td>displays gameinformation about a specific game</td></tr>
+      <tr><td>!end <i>gamenumber</i></td><td>ending game with the number</td></tr>
+      <tr><td>!setp <i>targetplayer</i> <i>level</i> <i>realm</i></td><td>setting a player level if he is confirmed</td></tr>
+      <tr><td>!perm <i>targteplayer</i></td><td>displays a player permission</td></tr>
+      <tr><td>!iprangeadd <i>iprange</i> <i>reason</i></td><td>adding an ip range ban</td></tr>
+      <tr><td rowspan="20">In Game Commands</td><td>!kick <i>targetplayer</i></td><td>kicks a player out of the game, autoban can occur on the conditions</td></tr>
+      <tr><td>!latency <i>latency</i></td><td>changes latency of a game</td></tr>
+      <tr><td>!synclimit <i>synclimit</i></td><td>changes synclimit of a game</td></tr>
+      <tr><td>!messages</td><td>enables refresh message</td></tr>
+      <tr><td>!openall</td><td>opening all slots</td></tr>
+      <tr><td>!closeall </td><td>close all slots</td></tr>
+      <tr><td>!virtualhost <i>name</i></td><td>renaming virtualhost for this lobby</td></tr>
+      <tr><td>!forcemode <i>modenumber</i></td><td>forces a mode if mode voting is enabled</td></tr>
+      <tr><td>!insult</td><td>fun command</td></tr>
+      <tr><td>!setinsult <i>targetplayer</i></td><td>fun command</td></tr>
+      <tr><td>!give <i>targetplayer</i> <i>amount</i> <i>type</i> <i>thing</i></td><td>fun command</td></tr>
+      <tr><td>!close</td><td>closing a slot</td></tr>
+      <tr><td>!holdslot <i>targetplayer</i> <i>slot</i></td><td>holding a slot for a player</td></tr>
+      <tr><td>!openall</td><td>opening all slots</td></tr>
+      <tr><td>!autobalance</td><td>runs a single balance</td></tr>
+      <tr><td>!ohbalance</td><td>enable balance on this bot</td></tr>
+      <tr><td>!winner <i>teamnumber</i></td><td>forcing a team as winner and ending the game</td></tr>
+      <tr><td>!setlevel <i>targetplayer</i> <i>level</i></td><td>setting a level for a user for this game</td></tr>
+      <tr><td>!gamelock</td><td>locking the game, only owners and level 9+ can run commands</td></tr>
+      <tr><td>!gameunlock</td><td>revert the previus command</td></tr>
+      <tr><td rowspan="1">Level 10:<br /><span style="color: red;"><b>Server Administrator</b></span></td><td rowspan="1">&nbsp;</td>
+          <td>Commands are hidden</td><td>&nbsp;</td></tr>
+    </tbody>
+  </table>
