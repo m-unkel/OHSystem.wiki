@@ -94,6 +94,7 @@
       <tr><td>!end</td><td>Can end the game imidiatly</td></tr>
       <tr><td>!hcl <i>hcl</i></td><td>setting a new HCL</td></tr>
       <tr><td>!hold <i>targetplayer</i></td><td>holding for a player a slot. Its diffrent from the normal ghost, a fake player join and reserving the slot, marked in yellow and named '!RES!', DO NOT KICK HIM!</td></tr>
+       <tr><td>!holdslot <i>targetplayer</i> <i>slot</i></td><td>holding a specific slot for a player, a fake player join and reserving the slot, marked in yellow and named '!RES!', DO NOT KICK HIM!</td></tr>
       <tr><td>!open <i>slot</i></td><td>open a slot</td></tr>
       <tr><td>!close <i>slot</i></td><td>close a slot</td></tr>
       <tr><td>!owner </td><td>setting game owner to the user, doesnt have a affect</td></tr>
