@@ -4,30 +4,15 @@
 **First we need to install the needed headers:**
 * For Ubuntu or debian:
 
-`apt-get install screen bzip2 tar build-essential g++ libmysql++-dev wget unzip libbz2-dev libgmp3-dev git`
+`apt-get install screen bzip2 tar build-essential g++ libmysql++-dev wget unzip libbz2-dev libgmp3-dev git libboost-all-dev`
 * For CentOS:
 
-`yum install screen bzip2 tar build-essential g++ libmysql++-dev wget unzip libbz2-dev libgmp3-dev git`
+`yum install screen bzip2 tar build-essential g++ libmysql++-dev wget unzip libbz2-dev libgmp3-dev git libboost-all-dev`
 
 **Now download boost libs and install them**
 * First go to home:
 
 `cd /home`
-* download boost:
-
-`wget http://downloads.sourceforge.net/project/boost/boost/1.54.0/boost_1_54_0.tar.bz2`
-* untar boost:
-
-`tar xjf boost_1_54_0.tar.bz2`
-* and install the boost libs:
-
-`cd boost_1_54_0`
-
-`./bootstrap.sh --with-libraries=filesystem,program_options,system,regex,thread,date_time --libdir=/usr/lib/`
-
-`./bjam`
-
-`./bjam install`
 
 **Now we can clone the project and install it:**
 * clone the project:
