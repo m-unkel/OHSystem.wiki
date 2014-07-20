@@ -9,11 +9,6 @@
 
 `yum install screen bzip2 tar build-essential g++ libmysql++-dev wget unzip libbz2-dev libgmp3-dev git libboost-all-dev`
 
-**Now download boost libs and install them**
-* First go to home:
-
-`cd /home`
-
 **Now we can clone the project and install it:**
 * clone the project:
 
