@@ -22,8 +22,7 @@
     1. CTRL+R -> cmd -> Enter
     2. `cd C:\boost_1_54_0\`
     3. `bootstrap`
-    4. `.\bjam`
-    5. `.\b2`
+    4. `.\b2`
 
   * Next we need to include the libs on the project. Go to Visual Studio 2010 and right click the solution ghost, and open the properties
     1. Select 'VC++ Directions' 
