@@ -26,8 +26,8 @@
 
   * Next we need to include the libs on the project. Go to Visual Studio 2010 and right click the solution ghost, and open the properties
     1. Select 'VC++ Directions' 
-    2. Add in Included Direction: `C;\boost_1_54_0;$(IncludePath)`
-    3. Add also on 'Library Directions': `C;\boost_1_54_0\stage\lib;`
+    2. Add in Included Direction: `C:\boost_1_54_0;$(IncludePath)`
+    3. Add also on 'Library Directions': `C:\boost_1_54_0\stage\lib;`
 
 * Now you can compile the whole solution. For this choose Release MySQL as property.
 
