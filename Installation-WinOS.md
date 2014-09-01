@@ -34,4 +34,4 @@
 
 * You should also compile update_stats located in 'ohsystem/ghost++/update_stats' rename the file in stats.exe and put it onto 'ohsystem/ghost++'
 
-* Now you can run the bot by using ghost++.exe and cinfigurate the default.cfg
+* Now you can run the bot by using ghost++.exe and configurate the default.cfg
