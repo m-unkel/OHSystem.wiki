@@ -1,4 +1,8 @@
-# Installation Guide - Win OS
+# Installation Guide - Win OS - DEPRECATED
+
+---
+WE NO LONGER SUPPORT WINDOWS OS, PLEASE USE A UNIX SYSTEM IF YOU WANT TO HOST WITH OHSYSTEM
+---
 
 ### Download/Install needed header, libraries & files
 - We require a boost version. Im workng always with 1.54.0+
